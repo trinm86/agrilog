@@ -205,4 +205,6 @@
  {"id":363,"ngay_nhap":"10/10/2026","tieu_de":"lân văn điển 1.5 tạ","don_gia":1000000.0,"so_luong":1.5,"thanh_tien":1500000.0,"loai_cay":"saurieng","loai_nhap":"mua","nam":"2027"}, 
  {"id":361,"ngay_nhap":"10/10/2026","tieu_de":"lân văn điển 1.5 tạ","don_gia":1000000.0,"so_luong":1.5,"thanh_tien":1500000.0,"loai_cay":"caphe","loai_nhap":"mua","nam":"2026"}, 
  {"id":368,"ngay_nhap":"17/10/2026","tieu_de":"Amistar Top 100ml","don_gia":140000.0,"so_luong":1.0,"thanh_tien":140000.0,"loai_cay":"saurieng","loai_nhap":"mua","nam":"2026"}, 
- {"id":369,"ngay_nhap":"17/10/2026","tieu_de":"lân văn điển (kg)","don_gia":8400.0,"so_luong":50.0,"thanh_tien":420000.0,"loai_cay":"caphe","loai_nhap":"mua","nam":"2026"}]
+ {"id":369,"ngay_nhap":"17/10/2026","tieu_de":"lân văn điển (kg)","don_gia":8400.0,"so_luong":50.0,"thanh_tien":420000.0,"loai_cay":"caphe","loai_nhap":"mua","nam":"2026"}, 
+ {"id":370,"ngay_nhap":"23/10/2026","tieu_de":"Sầu riêng","don_gia":40000.0,"so_luong":885.0,"thanh_tien":35400000.0,"loai_cay":"saurieng","loai_nhap":"ban","nam":"2026"}, 
+ {"id":371,"ngay_nhap":"23/10/2026","tieu_de":"Sầu riêng","don_gia":3000.0,"so_luong":44.0,"thanh_tien":132000.0,"loai_cay":"saurieng","loai_nhap":"ban","nam":"2026"}]
